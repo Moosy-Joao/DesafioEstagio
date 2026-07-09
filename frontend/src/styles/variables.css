@@ -1,0 +1,66 @@
+/**
+ * Design tokens for the application.
+ *
+ * The visual language is a "household ledger": a warm, paper-toned canvas,
+ * a brass accent for interactive elements, and dedicated colors for the two
+ * transaction types (receita/despesa) that are used consistently anywhere
+ * money is shown — tables, forms, totals.
+ */
+:root {
+  /* Surfaces */
+  --color-paper: #f3f4ee;
+  --color-surface: #ffffff;
+  --color-surface-alt: #fafaf6;
+
+  /* Text */
+  --color-ink: #1e2a22;
+  --color-ink-soft: #55604f;
+  --color-ink-faint: #838c78;
+
+  /* Lines */
+  --color-line: #dfe1d3;
+  --color-line-strong: #c7c9b6;
+
+  /* Brand accent (buttons, links, active states, focus) */
+  --color-brass: #96723a;
+  --color-brass-dark: #7a5c2d;
+  --color-brass-tint: rgba(150, 114, 58, 0.12);
+
+  /* Semantic: money in / money out */
+  --color-receita: #2f6b4f;
+  --color-receita-tint: rgba(47, 107, 79, 0.12);
+  --color-despesa: #a23b2b;
+  --color-despesa-tint: rgba(162, 59, 43, 0.12);
+
+  /* Feedback */
+  --color-danger: #a23b2b;
+  --color-danger-tint: rgba(162, 59, 43, 0.1);
+
+  /* Type */
+  --font-display: "IBM Plex Serif", "Iowan Old Style", Georgia, serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(30, 42, 34, 0.07);
+  --shadow-md: 0 8px 24px rgba(30, 42, 34, 0.1);
+
+  /* Layout */
+  --sidebar-width: 232px;
+  --content-max: 920px;
+}

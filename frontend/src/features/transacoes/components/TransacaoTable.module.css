@@ -1,0 +1,64 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th,
+.table td {
+  padding: var(--space-3) var(--space-3);
+  border-bottom: 1px solid var(--color-line);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table th {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-faint);
+  font-weight: 600;
+}
+
+.table tbody tr:hover {
+  background: var(--color-surface-alt);
+}
+
+.valorHeader {
+  text-align: right;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px var(--space-2);
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.badge.receita {
+  background: var(--color-receita-tint);
+  color: var(--color-receita);
+}
+
+.badge.despesa {
+  background: var(--color-despesa-tint);
+  color: var(--color-despesa);
+}
+
+.valor {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  font-weight: 600;
+}
+
+.valor.receita {
+  color: var(--color-receita);
+}
+
+.valor.despesa {
+  color: var(--color-despesa);
+}
